@@ -41,7 +41,7 @@
 
 공고를 넣으면 AI가 지원 요건을 뽑고, 마감에서 거꾸로 계산해 **응시할 시험 회차와 오늘 할 일**을 알려 줍니다. 실제 공고 20건으로 추출 정확도를 반복 측정. 웹 화면 디자인·구현과 시연 영상 담당.
 
-[서비스 바로가기](https://jobparser-production.up.railway.app) · [코드](https://github.com/leetin234/JobParser)
+[서비스 바로가기](https://jobparser-production.up.railway.app)
 
 ---
 
