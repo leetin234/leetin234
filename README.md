@@ -6,7 +6,7 @@
 
 작곡 전공 → 공연·문화기획 3년 → SSAFY 16기. 사람이 실제로 겪는 불편을 기획하고, AI와 함께 끝까지 만들어 배포합니다.
 
-📧 leetin234@gmail.com
+🌐 [포트폴리오 사이트](https://leetin234.github.io/portfolio/) · 📧 leetin234@gmail.com
 
 </div>
 
