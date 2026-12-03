@@ -40,8 +40,8 @@
 <td width="50%" valign="top">
 <a href="https://github.com/leetin234/trend-ai"><img src="assets/trend.jpg" width="100%" alt="Trend AI 시연"></a>
 <h3><a href="https://github.com/leetin234/trend-ai">Trend AI</a></h3>
-<b>여러 AI에게 일을 나눠 맡기는 작업실</b><br>
-Claude Code와 Codex 같은 AI 코딩 도구에 단계별로 역할을 주고, 한 단계의 결과가 다음 단계로 이어지게 합니다.<br><br>
+<b>인기 AI 스킬을 찾고, 작업 흐름을 저장해 반복하는 AI 작업실</b><br>
+GitHub 별 수 기준으로 지금 많이 쓰이는 AI 스킬과 자료를 찾아 바로 붙이고, 한 번 짠 작업 흐름은 보관해 두었다가 반복되는 일에 다시 불러와 Claude Code, Codex 같은 AI들에게 단계별로 맡깁니다.<br><br>
 <sub>개인 프로젝트</sub><br>
 <code>Electron</code> <code>node-pty</code> <code>xterm.js</code>
 </td>
