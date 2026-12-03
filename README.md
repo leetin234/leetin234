@@ -1,11 +1,11 @@
-<img src="assets/banner-v2.jpg" alt="이태인, 실제로 돌아가는 서비스를 끝까지 만듭니다" width="100%">
+<img src="assets/banner-v3.jpg" alt="이태인, 직접 기획하고 만든 앱과 게임" width="100%">
 
 <p align="center">
   <a href="https://leetin234.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-시연_영상으로_보기-1f6feb?style=for-the-badge" alt="포트폴리오"></a>
   <a href="mailto:leetin234@gmail.com"><img src="https://img.shields.io/badge/Email-leetin234@gmail.com-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="이메일"></a>
 </p>
 
-작곡을 전공하고 공연 기획과 운영을 3년 가까이 하다가 개발로 넘어왔습니다. 지금은 삼성청년SW·AI아카데미 16기에서 웹과 AI를 배우며, 공모전과 해커톤에 실제로 동작하는 결과물을 내고 있습니다.
+작곡을 전공하고 공연 기획과 운영을 3년 가까이 하다가 개발로 넘어왔습니다. 공모전과 해커톤, 개인 프로젝트로 차량용 앱, AI 서비스, iOS 앱, 3D 게임을 만들었습니다.
 
 ## 대표 프로젝트
 
