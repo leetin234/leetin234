@@ -5,7 +5,7 @@
   <a href="mailto:leetin234@gmail.com"><img src="https://img.shields.io/badge/Email-leetin234@gmail.com-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="이메일"></a>
 </p>
 
-약 3년간 문화 기획자로 일하며 대중의 관심과 참여를 이끌어내기 위해 공연과 문화사업을 기획해 왔습니다. 이제는 현장에서 만들던 경험을 앱과 서비스로 옮겨 온라인으로 확대하고자 합니다.
+약 3년간 문화 기획자로 일하며 관객에게 보다 가치 있는 시간을 선물하고자 공연과 문화사업을 기획해 왔습니다. 이제는 현장에서 만들던 경험을 앱과 서비스로 옮겨 온라인으로 확대하고자 합니다.
 
 ## 대표 프로젝트
 
