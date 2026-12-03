@@ -58,7 +58,7 @@ Codex · Claude Code · Antigravity에 **단계별 역할을 나누고, 결과�
 
 | 프로젝트 | 한 줄 소개 | 기술 |
 |---|---|---|
-| [LP 서재](https://github.com/leetin234/lp-music) | 앨범을 서재 칸에 꽂아 두고 레코드처럼 꺼내 듣는 음악 앱 | SwiftUI |
+| [LP 서재](https://github.com/leetin234/muse) | 앨범을 서재 칸에 꽂아 두고 레코드처럼 꺼내 듣는 음악 앱 | SwiftUI |
 | [BUTWIN TRIP](https://butwintrip.netlify.app) | 관광 데이터 + 생성형 AI 챗봇 여행 정보 웹 (SSAFY) | Vue 3 · OpenAI |
 | [Seven Days Away](https://github.com/leetin234/seven-days-away) | 실제 맨해튼 3D 거리에서 로컬 AI와 영어로 대화하는 게임 (3인) | Three.js · Qwen3 · Whisper |
 | [eat지](https://github.com/leetin234/eatji) | 예산 맞춤 두 끼 식단 + 바로 장보기 연결 (진행 중) | Next.js · React |
