@@ -5,7 +5,7 @@
   <a href="mailto:leetin234@gmail.com"><img src="https://img.shields.io/badge/Email-leetin234@gmail.com-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="이메일"></a>
 </p>
 
-작곡을 전공하고 공연 기획 및 운영을 3년 가까이 하다가 개발로 넘어왔습니다. 공모전과 해커톤, 개인 프로젝트로 차량용 앱, AI 서비스, iOS 앱, 3D 게임을 만들었습니다.
+작곡을 전공하고 3년 가까이 공연과 문화사업을 기획해 왔습니다. 이제는 현장에서 사람들을 만나며 쌓은 기획 경험을 앱과 서비스로 옮겨, 오프라인에서 만들던 경험을 온라인으로 확대하고자 합니다.
 
 ## 대표 프로젝트
 
