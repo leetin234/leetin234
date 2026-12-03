@@ -1,4 +1,4 @@
-<img src="assets/banner.jpg" alt="이태인, 실제로 돌아가는 서비스를 끝까지 만듭니다" width="100%">
+<img src="assets/banner-v2.jpg" alt="이태인, 실제로 돌아가는 서비스를 끝까지 만듭니다" width="100%">
 
 <p align="center">
   <a href="https://leetin234.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-시연_영상으로_보기-1f6feb?style=for-the-badge" alt="포트폴리오"></a>
