@@ -14,53 +14,61 @@
 <td width="50%" valign="top">
 <a href="https://github.com/leetin234/slot-chain"><img src="assets/slot.gif" width="100%" alt="SLOT CHAIN 시연"></a>
 <h3><a href="https://github.com/leetin234/slot-chain">SLOT CHAIN</a></h3>
-늦을 것 같으면 같은 식당 예약끼리 시간을 순환 교환하는 차량 앱.<br>
-늦는 팀 <b>2 → 0팀</b>, 전체 대기 <b>32 → 13분</b> (시연 시나리오)<br>
-<sub>현대자동차그룹 차량용 앱 개발 공모전 · Kotlin, Compose, Android Automotive</sub>
+<b>늦을 것 같을 때, 예약을 대신 조율해 주는 차량 앱</b><br>
+길이 막혀 식당 예약에 늦을 것 같으면, 같은 식당 손님들끼리 시간을 맞바꿔 아무도 기다리지 않게 합니다.<br><br>
+<sub>현대자동차그룹 차량용 앱 개발 공모전</sub><br>
+<code>Kotlin</code> <code>Jetpack Compose</code> <code>Android Automotive</code>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/leetin234/stadium-live"><img src="assets/stadium.gif" width="100%" alt="STADIUM LIVE 시연"></a>
 <h3><a href="https://github.com/leetin234/stadium-live">STADIUM LIVE</a></h3>
-야구 중계에 맞춰 차 안 조명과 송풍, 심박과 함성을 움직이는 앱.<br>
-재생 위치 기준 <b>25ms</b> 동기화 엔진, 테스트 13개<br>
-<sub>현대자동차그룹 차량용 앱 개발 공모전, 3인 팀 대표 · Kotlin, Media3</sub>
+<b>운전 중에도 야구장에 있는 것처럼</b><br>
+라디오 중계에 맞춰 차 안 조명과 바람, 함성이 함께 움직입니다. 9회말 끝내기 순간에는 차 안 전체가 응원석이 됩니다.<br><br>
+<sub>현대자동차그룹 차량용 앱 개발 공모전, 3인 팀 대표</sub><br>
+<code>Kotlin</code> <code>Media3</code> <code>Pleos Vehicle SDK</code>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://jobparser-production.up.railway.app"><img src="assets/route.gif" width="100%" alt="RouteMaker 시연"></a>
 <h3><a href="https://jobparser-production.up.railway.app">RouteMaker</a></h3>
-채용공고 마감에서 거꾸로 계산해 응시할 시험 회차를 알려 주는 AI 서비스.<br>
-<b>4일</b> 만에 실서비스 배포, 실제 공고 20건으로 추출 측정<br>
-<sub>2026 대한민국 청년 CAREER FAIR AI 해커톤, 팀 잡파서 · FastAPI, Claude API</sub>
+<b>이 공고, 언제까지 무엇을 준비해야 할까</b><br>
+채용공고를 붙여 넣으면 마감에서 거꾸로 계산해 응시해야 할 시험 회차까지 알려 줍니다. 해커톤 4일 만에 실제 서비스로 배포했습니다.<br><br>
+<sub>2026 대한민국 청년 CAREER FAIR AI 해커톤, 팀 잡파서</sub><br>
+<code>Python</code> <code>FastAPI</code> <code>Claude API</code>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/leetin234/trend-ai"><img src="assets/trend.jpg" width="100%" alt="Trend AI 화면"></a>
+<a href="https://github.com/leetin234/trend-ai"><img src="assets/trend.jpg" width="100%" alt="Trend AI 시연"></a>
 <h3><a href="https://github.com/leetin234/trend-ai">Trend AI</a></h3>
-Claude Code, Codex 같은 AI 코딩 도구를 단계별로 나눠 한 화면에서 지휘하는 데스크톱 앱.<br>
-AI 세션 <b>8개</b> 동시 실행, 단위 테스트 27개<br>
-<sub>개인 프로젝트 · Electron, node-pty, xterm.js</sub>
+<b>여러 AI에게 일을 나눠 맡기는 작업실</b><br>
+Claude Code와 Codex 같은 AI 코딩 도구에 단계별로 역할을 주고, 한 단계의 결과가 다음 단계로 이어지게 합니다.<br><br>
+<sub>개인 프로젝트</sub><br>
+<code>Electron</code> <code>node-pty</code> <code>xterm.js</code>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/leetin234/muse"><img src="assets/muse.gif" width="46%" align="left" alt="muse 시연" style="margin-right:12px"></a>
+<a href="https://github.com/leetin234/muse"><img src="assets/muse.gif" width="46%" align="left" alt="muse 시연"></a>
 <h3><a href="https://github.com/leetin234/muse">muse</a></h3>
-앨범을 서재 칸에 꽂아 두고 원형 랙에서 꺼내 듣는 iOS 음악 앱.<br><br>
-레코드 질감 음향 효과, 3D 레코드 방, 앱 안 결제까지 직접 구현<br><br>
-<sub>개인 프로젝트, 출시 준비 중 · SwiftUI, AVAudioEngine, SceneKit</sub>
+<b>다시 꺼내 듣고 싶은 앨범을 위한 서재</b><br>
+앨범을 서재에 꽂아 두고, 랙을 돌려 오늘의 한 장을 고릅니다. 레코드 질감의 소리와 3D 레코드 방까지 담았습니다.<br><br>
+<sub>개인 프로젝트, 앱스토어 출시 준비 중</sub><br>
+<code>SwiftUI</code> <code>AVAudioEngine</code> <code>SceneKit</code>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/leetin234/seven-days-away"><img src="assets/sda.gif" width="100%" alt="Seven Days Away 시연"></a>
 <h3><a href="https://github.com/leetin234/seven-days-away">Seven Days Away</a></h3>
-실제 지도로 만든 뉴욕 3D 거리에서 영어로 대화하며 7일을 보내는 게임.<br>
-저장소 관리, 퀘스트와 스토리 담당<br>
-<sub>3인 팀 · TypeScript, Three.js, whisper.cpp, llama.cpp</sub>
+<b>뉴욕에서 보내는 7일, 영어로</b><br>
+입국심사부터 지하철까지, 여행에서 실제로 쓰는 영어를 게임 속 사람들과 대화하며 익힙니다.<br><br>
+<sub>3인 팀, 저장소 관리 및 퀘스트·스토리 담당</sub><br>
+<code>TypeScript</code> <code>Three.js</code> <code>whisper.cpp</code>
 <br><br>
 <img src="assets/yeoul.gif" width="100%" alt="여울 시연">
 <h3>여울</h3>
-계곡에서 재료를 모아 캠프를 짓는 3D 캠핑 게임<br>
-<sub>개인 프로젝트 · Godot 4, WebGL</sub>
+<b>계곡에서 보내는 느린 하루</b><br>
+재료를 모아 캠프를 짓고, 송어를 잡아 구워 먹는 3D 캠핑 게임입니다.<br><br>
+<sub>개인 프로젝트</sub><br>
+<code>Godot 4</code> <code>WebGL</code>
 </td>
 </tr>
 </table>
