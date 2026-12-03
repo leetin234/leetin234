@@ -14,8 +14,8 @@
 <td width="50%" valign="top">
 <a href="https://github.com/leetin234/slot-chain"><img src="assets/slot.gif" width="100%" alt="SLOT CHAIN 시연"></a>
 <h3><a href="https://github.com/leetin234/slot-chain">SLOT CHAIN</a></h3>
-<b>늦을 것 같을 때, 예약을 대신 조율해 주는 차량 앱</b><br>
-길이 막혀 식당 예약에 늦을 것 같으면, 같은 식당 손님들끼리 시간을 맞바꿔 아무도 기다리지 않게 합니다.<br><br>
+<b>도착 시각으로 식당 예약표 전체를 최적화하는 차량 앱</b><br>
+늦는 손님이 생기면 같은 식당 예약들의 시간 배치를 다시 계산해, 손님의 대기와 식당의 빈 테이블을 함께 줄입니다.<br><br>
 <sub>현대자동차그룹 차량용 앱 개발 공모전</sub><br>
 <code>Kotlin</code> <code>Jetpack Compose</code> <code>Android Automotive</code>
 </td>
