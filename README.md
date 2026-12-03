@@ -60,13 +60,13 @@ GitHub 별 수 기준으로 지금 많이 쓰이는 AI 스킬과 자료를 찾�
 <h3><a href="https://github.com/leetin234/seven-days-away">Seven Days Away</a></h3>
 <b>뉴욕에서 보내는 7일, 영어로</b><br>
 입국심사부터 지하철까지, 여행에서 실제로 쓰는 영어를 게임 속 사람들과 대화하며 익힙니다.<br><br>
-<sub>3인 팀, 저장소 관리 및 퀘스트·스토리 담당</sub><br>
+<sub>3인 팀, 총괄 기획, 저장소 관리 및 그래픽·퀘스트·스토리 담당</sub><br>
 <code>TypeScript</code> <code>Three.js</code> <code>whisper.cpp</code>
 <br><br>
 <img src="assets/yeoul.gif" width="100%" alt="여울 시연">
 <h3>여울</h3>
 <b>계곡에서 보내는 느린 하루</b><br>
-재료를 모아 캠프를 짓고, 송어를 잡아 구워 먹는 3D 캠핑 게임입니다.<br><br>
+광활한 자연 속에서 재료를 모아 캠프를 짓고, 사진을 찍는 3D 캠핑, 출사 게임입니다.<br><br>
 <sub>개인 프로젝트</sub><br>
 <code>Godot 4</code> <code>WebGL</code>
 </td>
