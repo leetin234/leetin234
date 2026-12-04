@@ -33,7 +33,7 @@
 <a href="https://jobparser-production.up.railway.app"><img src="assets/route.gif" width="100%" alt="RouteMaker 시연"></a>
 <h3><a href="https://jobparser-production.up.railway.app">RouteMaker</a></h3>
 <b>이 공고, 언제까지 무엇을 준비해야 할까</b><br>
-채용공고를 붙여 넣으면 마감에서 거꾸로 계산해 응시해야 할 시험 회차까지 알려 줍니다. 해커톤 4일 만에 실제 서비스로 배포했습니다.<br><br>
+채용공고를 붙여 넣으면 마감에서 거꾸로 계산해 응시해야 할 시험 회차까지 알려 줍니다. AI가 뽑은 요건은 공고 원문과 다시 대조해, 근거가 없으면 판정을 보류합니다.<br><br>
 <sub>2026 대한민국 청년 CAREER FAIR AI 해커톤, 팀 잡파서</sub><br>
 <code>Python</code> <code>FastAPI</code> <code>Claude API</code>
 </td>
