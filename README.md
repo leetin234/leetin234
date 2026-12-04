@@ -38,8 +38,8 @@
 <code>Python</code> <code>FastAPI</code> <code>Claude API</code>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/leetin234/trend-ai"><img src="assets/trend.jpg" width="100%" alt="Trend AI 시연"></a>
-<h3><a href="https://github.com/leetin234/trend-ai">Trend AI</a></h3>
+<a href="https://github.com/leetin234/trend-ai-showcase"><img src="assets/trend.jpg" width="100%" alt="Trend AI 시연"></a>
+<h3><a href="https://github.com/leetin234/trend-ai-showcase">Trend AI</a></h3>
 <b>인기 AI 스킬을 찾고, 작업 흐름을 저장해 반복하는 AI 작업실</b><br>
 GitHub 별 수 기준으로 지금 많이 쓰이는 AI 스킬과 자료를 찾아 바로 붙이고, 한 번 짠 작업 흐름은 보관해 두었다가 반복되는 일에 다시 불러와 Claude Code, Codex 같은 AI들에게 단계별로 맡깁니다.<br><br>
 <sub>개인 프로젝트</sub><br>
@@ -48,8 +48,8 @@ GitHub 별 수 기준으로 지금 많이 쓰이는 AI 스킬과 자료를 찾�
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/leetin234/seven-days-away"><img src="assets/sda.gif" width="100%" alt="Seven Days Away 시연"></a>
-<h3><a href="https://github.com/leetin234/seven-days-away">Seven Days Away</a></h3>
+<a href="https://github.com/leetin234/seven-days-away-showcase"><img src="assets/sda.gif" width="100%" alt="Seven Days Away 시연"></a>
+<h3><a href="https://github.com/leetin234/seven-days-away-showcase">Seven Days Away</a></h3>
 <b>뉴욕에서 보내는 7일, 영어로</b><br>
 입국심사부터 지하철까지, 여행에서 실제로 쓰는 영어를 게임 속 사람들과 대화하며 익힙니다.<br><br>
 <sub>3인 팀, 총괄 기획, 저장소 관리 및 그래픽·퀘스트·스토리 담당</sub><br>
@@ -69,12 +69,12 @@ GitHub 별 수 기준으로 지금 많이 쓰이는 AI 스킬과 자료를 찾�
     <table>
       <tr>
         <td width="220" valign="top">
-          <a href="https://github.com/leetin234/muse">
+          <a href="https://github.com/leetin234/muse-showcase">
             <img src="assets/muse.gif" width="200" alt="muse 시연">
           </a>
         </td>
         <td valign="top">
-          <h3><a href="https://github.com/leetin234/muse">muse</a></h3>
+          <h3><a href="https://github.com/leetin234/muse-showcase">muse</a></h3>
           <b>다시 꺼내 듣고 싶은 앨범을 위한 서재</b><br>
           앨범을 서재에 꽂아 두고, 랙을 돌려 오늘의 한 장을 고릅니다. 레코드 질감의 소리와 3D 레코드 방까지 담았습니다.<br><br>
           <sub>개인 프로젝트, 앱스토어 출시 준비 중</sub><br>
