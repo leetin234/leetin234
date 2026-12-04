@@ -65,16 +65,25 @@ GitHub 별 수 기준으로 지금 많이 쓰이는 AI 스킬과 자료를 찾�
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
-<a href="https://github.com/leetin234/muse"><img src="assets/muse.gif" width="200" align="left" hspace="16" alt="muse 시연"></a>
-<h3><a href="https://github.com/leetin234/muse">muse</a></h3>
-<b>다시 꺼내 듣고 싶은 앨범을 위한 서재</b><br>
-앨범을 서재에 꽂아 두고, 랙을 돌려 오늘의 한 장을 고릅니다. 레코드 질감의 소리와 3D 레코드 방까지 담았습니다.<br><br>
-<sub>개인 프로젝트, 앱스토어 출시 준비 중</sub><br>
-<code>SwiftUI</code> <code>AVAudioEngine</code> <code>SceneKit</code>
-</td>
+  <td colspan="2" valign="top">
+    <table>
+      <tr>
+        <td width="220" valign="top">
+          <a href="https://github.com/leetin234/muse">
+            <img src="assets/muse.gif" width="200" alt="muse 시연">
+          </a>
+        </td>
+        <td valign="top">
+          <h3><a href="https://github.com/leetin234/muse">muse</a></h3>
+          <b>다시 꺼내 듣고 싶은 앨범을 위한 서재</b><br>
+          앨범을 서재에 꽂아 두고, 랙을 돌려 오늘의 한 장을 고릅니다. 레코드 질감의 소리와 3D 레코드 방까지 담았습니다.<br><br>
+          <sub>개인 프로젝트, 앱스토어 출시 준비 중</sub><br>
+          <code>SwiftUI</code> <code>AVAudioEngine</code> <code>SceneKit</code>
+        </td>
+      </tr>
+    </table>
+  </td>
 </tr>
-</table>
 
 ## 기술
 
