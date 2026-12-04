@@ -109,7 +109,7 @@ GitHub 별 수 기준으로 지금 많이 쓰이는 AI 스킬과 자료를 찾�
 |---|---|---|
 | [SSAFY AI 챌린지](https://leetin234.github.io/portfolio/#vqa) | 사진 속 한국어를 읽고 4지선다로 답하는 모델 대회, 팀장. 7일 동안 공개 점수 93.66%에서 97.77%로 | PyTorch, Transformers, LoRA |
 | [BUTWIN TRIP](https://github.com/leetin234/butwin-trip) | 관광 데이터 안에서만 답하는 AI 챗봇 여행 웹, [서비스](https://butwintrip.netlify.app) | Vue 3, OpenAI |
-| [뭐 eat지](https://github.com/leetin234/eatji) | 예산 안에서 두 끼를 짜고 남은 재료를 다음 끼니에 쓰는 장보기 도우미 (개발 중) | Next.js |
+| [뭐 eat지](https://github.com/leetin234/eatji) | 먹고 싶은 메뉴를 말하면 AI가 예산 안에서 재료 조합을 짜 구매 링크까지 주고, 남은 재료로 다음 끼니를 추천하는 장보기 AI 에이전트 (개발 중) | Next.js |
 | 우리 WON, Only ONE | 계좌 1개와 카드 1장으로 금융생활을 묶는 AI 에이전트 서비스 제안, 우리은행 × SSAFY 공모전 | 기획 |
 
 ## 경력
