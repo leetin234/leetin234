@@ -48,27 +48,30 @@ GitHub 별 수 기준으로 지금 많이 쓰이는 AI 스킬과 자료를 찾�
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/leetin234/muse"><img src="assets/muse.gif" width="46%" align="left" alt="muse 시연"></a>
-<h3><a href="https://github.com/leetin234/muse">muse</a></h3>
-<b>다시 꺼내 듣고 싶은 앨범을 위한 서재</b><br>
-앨범을 서재에 꽂아 두고, 랙을 돌려 오늘의 한 장을 고릅니다. 레코드 질감의 소리와 3D 레코드 방까지 담았습니다.<br><br>
-<sub>개인 프로젝트, 앱스토어 출시 준비 중</sub><br>
-<code>SwiftUI</code> <code>AVAudioEngine</code> <code>SceneKit</code>
-</td>
-<td width="50%" valign="top">
 <a href="https://github.com/leetin234/seven-days-away"><img src="assets/sda.gif" width="100%" alt="Seven Days Away 시연"></a>
 <h3><a href="https://github.com/leetin234/seven-days-away">Seven Days Away</a></h3>
 <b>뉴욕에서 보내는 7일, 영어로</b><br>
 입국심사부터 지하철까지, 여행에서 실제로 쓰는 영어를 게임 속 사람들과 대화하며 익힙니다.<br><br>
 <sub>3인 팀, 총괄 기획, 저장소 관리 및 그래픽·퀘스트·스토리 담당</sub><br>
 <code>TypeScript</code> <code>Three.js</code> <code>whisper.cpp</code>
-<br><br>
+</td>
+<td width="50%" valign="top">
 <img src="assets/yeoul.gif" width="100%" alt="여울 시연">
 <h3>여울</h3>
 <b>계곡에서 보내는 느린 하루</b><br>
 광활한 자연 속에서 재료를 모아 캠프를 짓고, 사진을 찍는 3D 캠핑, 출사 게임입니다.<br><br>
 <sub>개인 프로젝트</sub><br>
 <code>Godot 4</code> <code>WebGL</code>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/leetin234/muse"><img src="assets/muse.gif" width="200" align="left" hspace="16" alt="muse 시연"></a>
+<h3><a href="https://github.com/leetin234/muse">muse</a></h3>
+<b>다시 꺼내 듣고 싶은 앨범을 위한 서재</b><br>
+앨범을 서재에 꽂아 두고, 랙을 돌려 오늘의 한 장을 고릅니다. 레코드 질감의 소리와 3D 레코드 방까지 담았습니다.<br><br>
+<sub>개인 프로젝트, 앱스토어 출시 준비 중</sub><br>
+<code>SwiftUI</code> <code>AVAudioEngine</code> <code>SceneKit</code>
 </td>
 </tr>
 </table>
